@@ -1,0 +1,2 @@
+<svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" d="M22 14v31c0 9-5 14-12 14-5 0-8-3-9-8l7-1c0 2 1 3 3 3 3 0 4-2 4-6V22l-4 2 4-7z"/><path fill="#ffc21a" d="M16 12 29 3l9 8v4l-9-7-13 9z"/><path fill="#f5a30f" d="M25 14l5-3v48h-5z"/><path fill="#e2661b" d="M33 12l8 6v33h16l5 8H33z"/><path fill="#ffc21a" d="M52 27l6 9H46z"/><path fill="#fff" d="M52 48l-6-9h12z"/></svg>
+<span class="logo-text">Joy <b>Lifts</b></span>
